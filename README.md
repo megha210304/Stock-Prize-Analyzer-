@@ -2,6 +2,9 @@
 
 A Streamlit web application for analyzing historical stock price data with interactive visualizations.
 
+<img width="1903" height="877" alt="image" src="https://github.com/user-attachments/assets/caec9bda-c1a3-4b29-a8d2-d5992e3eb861" />
+
+
 ## Features
 
 - **Stock Data Retrieval**: Fetch historical stock data using the yfinance library
